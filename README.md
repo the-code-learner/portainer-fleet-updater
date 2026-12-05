@@ -1,3 +1,7 @@
+<p align="center">
+  <img src="./assets/repository-banner.svg" alt="portainer-fleet-updater — repository banner" width="100%" />
+</p>
+
 # Portainer Fleet Updater
 
 A small self-hosted companion for Portainer that aims to make Portainer Server, Portainer Agents and selected Docker stacks easier to review and update from one place.
